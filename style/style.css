@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.work-sans {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
+/* nave disigen */
+.header{
+    width: 1600px;
+    height: 830px;
+    background:rgba(255, 248, 243, 1);
+    background-image: url(../images/developer.png), url(../images/header_bg.png);
+    background-repeat: no-repeat;
+    background-position: top left, bottom right;
+}
+
+span{
+    color:rgba(253, 110, 10, 1) ;
+}
+
+.nave-ber{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 50px 0px 50px 200px ;
+    margin-top: 0;
+    padding-top: 50px;
+    margin-right: ;
+}
+
+ul{
+    display: flex;
+    align-items: center;
+    
+}
+nav ul li{
+    list-style: none;
+    margin-right:50px ;
+    color: #474747;
+    
+    
+}
+.dark{
+    color: #474747;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #757575;
+}
+.btn-primary{
+    background-color:rgba(253, 110, 10, 1) ;
+    padding: 20px 50px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    tab-size: 20px;
+
+}
+/* banner dising  */
+.banner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin:0px 35px 0px 200px ;
+}
+.banner-greetings{
+    font-size: 50px;
+    font-weight: 500;
+}
+
+.banner-titel{
+    font-size: 80px;
+    font-weight: bold;
+}
+.banner-text{
+    font-size: 30px;
+    font-weight: 500;
+}
+.contact-btn{
+    background: transparent;
+    border: 1px solid rgba(253, 110, 10, 1);
+    color:rgba(253, 110, 10, 1);
+    font-size: 20px;
+    font-weight: 700;
+    margin-left: 10px;
+    width: 160px;
+    height: 64px;
+
+}
+
+.hardy-imgb{
+    width: 580px;
+    height: 670px;
+}
